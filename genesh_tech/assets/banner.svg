@@ -1,0 +1,66 @@
+<svg width="1584" height="396" viewBox="0 0 1584 396" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0e17"/>
+      <stop offset="55%" stop-color="#0d1321"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f7ff"/>
+      <stop offset="50%" stop-color="#7c5cff"/>
+      <stop offset="100%" stop-color="#ff6bd6"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00f7ff" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#00f7ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7c5cff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#7c5cff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e2a3f" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1584" height="396" fill="url(#bg)"/>
+  <rect width="1584" height="396" fill="url(#grid)" opacity="0.5"/>
+  <circle cx="1300" cy="90" r="260" fill="url(#glow1)"/>
+  <circle cx="180" cy="330" r="220" fill="url(#glow2)"/>
+
+  <!-- circuit line accents -->
+  <g stroke="#00f7ff" stroke-opacity="0.35" stroke-width="2" fill="none">
+    <path d="M 60 340 L 60 300 L 140 300 L 140 250"/>
+    <circle cx="140" cy="250" r="4" fill="#00f7ff" stroke="none"/>
+    <path d="M 1520 60 L 1520 100 L 1440 100 L 1440 150"/>
+    <circle cx="1440" cy="150" r="4" fill="#7c5cff" stroke="none"/>
+  </g>
+
+  <!-- name -->
+  <text x="80" y="150" font-family="Consolas, 'Fira Code', monospace" font-size="26" fill="#00f7ff" opacity="0.85">&lt;/&gt; portfolio.init()</text>
+
+  <text x="78" y="225" font-family="Segoe UI, Arial, sans-serif" font-size="72" font-weight="700" fill="#f5f7fa">Ganesh A</text>
+
+  <text x="80" y="270" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="500" fill="url(#accent)">AI &amp; Data Science Enthusiast · MCA Student</text>
+
+  <text x="80" y="315" font-family="Consolas, 'Fira Code', monospace" font-size="20" fill="#8b96a8">Python · Machine Learning · Deep Learning · Computer Vision · SQL · Power BI</text>
+
+  <!-- bottom accent bar -->
+  <rect x="0" y="388" width="1584" height="8" fill="url(#accent)"/>
+
+  <!-- right side decorative node graph -->
+  <g opacity="0.9">
+    <circle cx="1330" cy="230" r="6" fill="#00f7ff"/>
+    <circle cx="1400" cy="190" r="5" fill="#7c5cff"/>
+    <circle cx="1460" cy="245" r="6" fill="#ff6bd6"/>
+    <circle cx="1410" cy="290" r="4" fill="#00f7ff"/>
+    <circle cx="1480" cy="180" r="4" fill="#7c5cff"/>
+    <g stroke="#3a4b66" stroke-width="1.5">
+      <line x1="1330" y1="230" x2="1400" y2="190"/>
+      <line x1="1400" y1="190" x2="1460" y2="245"/>
+      <line x1="1460" y1="245" x2="1410" y2="290"/>
+      <line x1="1330" y1="230" x2="1410" y2="290"/>
+      <line x1="1400" y1="190" x2="1480" y2="180"/>
+    </g>
+  </g>
+</svg>
